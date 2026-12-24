@@ -4,7 +4,17 @@
 
 ![Better Taste. If it was worth a look, save your take. Let AI use today’s judgment next time.](docs/images/en/better-taste-cover.jpg)
 
-**A way to show AI what you like, even when you can’t put it into words.** Better Taste is a skill for AI agents. As you pick photos, shortlist stories, or revise a proposal, tell your agent what works and what doesn’t. It can save those decisions along with your reasons. Next time, ask it to look back at what you picked before it gets to work.
+<p align="center">
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-v1.0.0-2454C4" alt="version · v1.0.0"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-319143" alt="license · MIT"></a>
+  <img src="https://img.shields.io/badge/feedback-ratings%20%2B%20notes-B45309" alt="feedback · ratings + notes">
+  <img src="https://img.shields.io/badge/tested-67%20scenarios-167C72" alt="tested · 67 scenarios">
+  <a href="#how-to-rate"><img src="https://img.shields.io/badge/demo-watch-B72D2D" alt="demo · watch"></a>
+  <img src="https://img.shields.io/badge/built%20by-Truman%20%40%20YITANG-183653" alt="built by · Truman @ YITANG">
+</p>
+
+> **A way to show AI what you like, even when you can’t put it into words.** As you pick photos, shortlist stories, or revise a proposal, tell AI what works and what doesn’t. Better Taste saves those choices and your reasons so AI can draw on them the next time you create something.
+
 
 ## If AI is getting so good, why am I still here picking photos?
 
