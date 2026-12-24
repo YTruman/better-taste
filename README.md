@@ -4,8 +4,16 @@
 
 ![Better Taste｜只要花了时间看，就把反馈存下来。让 AI 下次能用上你今天的判断。](docs/images/better-taste-cover.jpg)
 
-**一套给 AI 时代设计的个人偏好表达系统。** 你照常挑图、选稿、改方案，顺手告诉 AI 哪个好、哪个不行。Better Taste 是一份给 AI Agent 用的 Skill，帮你把这些判断存下来。下次再做同类工作，可以先让 AI 翻翻你以前是怎么选的。
+<p align="center">
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/%E7%89%88%E6%9C%AC-v1.0.0-2454C4" alt="版本 · v1.0.0"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/%E5%BC%80%E6%BA%90%E5%8D%8F%E8%AE%AE-MIT-319143" alt="开源协议 · MIT"></a>
+  <img src="https://img.shields.io/badge/%E5%81%8F%E5%A5%BD%E5%8F%8D%E9%A6%88-%E6%89%93%E5%88%86%EF%BC%8B%E6%89%B9%E6%B3%A8-B45309" alt="偏好反馈 · 打分＋批注">
+  <img src="https://img.shields.io/badge/%E5%9C%BA%E6%99%AF%E6%B5%8B%E8%AF%95-67%20%E4%B8%AA%E5%9C%BA%E6%99%AF-167C72" alt="场景测试 · 67 个场景">
+  <a href="#怎么打分"><img src="https://img.shields.io/badge/%E6%93%8D%E4%BD%9C%E6%BC%94%E7%A4%BA-%E7%82%B9%E5%87%BB%E6%9F%A5%E7%9C%8B-B72D2D" alt="操作演示 · 点击查看"></a>
+  <img src="https://img.shields.io/badge/%E5%87%BA%E5%93%81%E6%96%B9-Truman%20%40%20%E4%B8%80%E5%A0%82-183653" alt="出品方 · Truman @ 一堂">
+</p>
 
+> **一套给 AI 时代设计的个人偏好表达系统。** 你照常挑图、选稿、改方案，顺手告诉 AI 哪个好、哪个不行。Better Taste 帮你把这些判断存下来，让 AI 在下一次创作时，用上你过去积累的经验和品味。
 
 ## AI 越来越能干了，怎么我还在这儿挑图？
 
