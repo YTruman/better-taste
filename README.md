@@ -106,6 +106,26 @@ Better Taste 让你从具体的取舍开始。它让 Agent 把原件位置、你
 
 只做一次、以后用不上，直接挑完走人就好。
 
+
+## 怎么安装？
+
+复制下面这段话，发给你的 AI Agent：
+
+```text
+请帮我安装 Better Taste：https://github.com/YTruman/better-taste
+
+安装后确认客户端能识别它，检查 SKILL.md、references/quick-start.md 和 references/scenario-scan.md 是否齐全可读。失败、缺件或无法核实时，说明原因并停下。
+
+检查通过后，用一句话确认安装。如果我已说明任务，直接处理；否则原样展示 references/quick-start.md 中的「欢迎语」，等我选择，不自动巡查或接入。
+```
+
+安装完成后，你可以直接对 AI 说：
+
+- **「帮助」**——一分钟教会你怎么用。
+- **「巡查」**——帮你找出工作中最值得使用 Better Taste 的场景。
+- **「给这个项目接入 Better Taste」**——直接开始。
+
+
 ## 那 3000 张照片，难道要我先打完分？
 
 当然不用。**你是来挑图的，又不是来给 AI 做数据标注的。**
