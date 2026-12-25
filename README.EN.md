@@ -104,6 +104,25 @@ Where should you start? Ask yourself: **Will I do this again? Do I have a lot to
 
 If it’s a one-off and you’ll never use the decision again, just pick and move on.
 
+## How to install
+
+Copy the prompt below and send it to your AI agent:
+
+```text
+Please install Better Taste from https://github.com/YTruman/better-taste
+
+After installation, confirm that the client recognizes the skill and that SKILL.md, references/quick-start.md, and references/scenario-scan.md are all present and readable. If installation fails, any file is missing, or verification is not possible, explain the issue and stop.
+
+Once verified, confirm installation in one sentence. If I have already specified a task, proceed directly with it. Otherwise, read the “欢迎语” (Welcome) section in references/quick-start.md, present it faithfully in English, and wait for my choice. Do not automatically scan my projects or start integrating the skill.
+```
+
+Once installed, you can simply tell your AI agent:
+
+- **“Help”** — Learn how to use Better Taste in one minute.
+- **“Find use cases”** — Discover where Better Taste could be most useful in your work.
+- **“Integrate Better Taste into this project”** — Get started right away.
+
+
 ## Do I have to rate all 3,000 photos first?
 
 Of course not. **You’re here to pick a photo, not label a dataset.**
