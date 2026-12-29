@@ -1,108 +1,158 @@
 # Better Taste
 
-**English** | [中文](README.md)
+**English** | [中文](README.md) · [Watch the demo](#four-actions-are-enough) · [Install](#how-to-install)
 
-![Better Taste. If it was worth a look, save your take. Let AI use today’s judgment next time.](docs/images/en/better-taste-cover.jpg)
+![Better Taste — Turn your taste and judgment into data AI can use.](docs/images/en/better-taste-launch.jpg)
 
 <p align="center">
   <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-v1.0.0-2454C4" alt="version · v1.0.0"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-319143" alt="license · MIT"></a>
   <img src="https://img.shields.io/badge/feedback-ratings%20%2B%20notes-B45309" alt="feedback · ratings + notes">
   <img src="https://img.shields.io/badge/tested-67%20scenarios-167C72" alt="tested · 67 scenarios">
-  <a href="#how-to-rate"><img src="https://img.shields.io/badge/demo-watch-B72D2D" alt="demo · watch"></a>
+  <a href="#four-actions-are-enough"><img src="https://img.shields.io/badge/demo-watch-B72D2D" alt="demo · watch"></a>
   <img src="https://img.shields.io/badge/built%20by-Truman%20%40%20YITANG-183653" alt="built by · Truman @ YITANG">
 </p>
 
-> **A way to show AI what you like, even when you can’t put it into words.** As you pick photos, shortlist stories, or revise a proposal, tell AI what works and what doesn’t. Better Taste saves those choices and your reasons so AI can draw on them the next time you create something.
+> **You’ve worked with AI hundreds of times. Has it picked up on the part of your job that took you years to learn?**
 
+Every morning, you ask AI to find 100 news stories. You pick three to share with your team.
 
-## If AI is getting so good, why am I still here picking photos?
+On day one, it takes you half an hour. A month later, it still takes half an hour.
 
-You used to wait two days for a designer to send three poster concepts. You picked one.
+And there, near the top of the list, is **exactly the kind of story you told it to stop recommending last week.**
 
-Now you tell AI, “Give me twenty more.”
+## The most expensive part of using AI might not be the tokens
 
-They’re ready in seconds. Your turn.
+![What we waste most today isn’t AI tokens. It’s human judgment. — Truman, CEO of YITANG](docs/images/en/better-taste-quote-strip.png)
 
-> Nope. Next.
->
-> Oh, I like this one. Keep it.
->
-> Wait, which one had that gorgeous light? Number seven or seventeen?
->
-> Why does the skin look like plastic again? Didn’t we go over this last time?
+AI can write 20 more headlines in seconds. Knowing which one to publish might have taken you a decade in the business.
 
-By the end of the afternoon, you’ve spent more time flipping through images than doing anything else.
+You publish one. What happened to the other 19? Which one needed just a single word changed? Which one would get the most clicks but should never run?
 
-You finally pick one, download it, send it off, and close the window. Next week, you need another poster. Your AI asks, **“What sort of style do you like? Could you send a few references?”**
+Most of those decisions disappear when you close the chat.
 
-What was that whole afternoon for?
+**Better Taste is an open-source skill for AI agents.** It helps you capture what you liked, what you rejected, and why, right where you already pick photos, edit copy, or review proposals. Next time, ask your agent to pull up the originals and your notes and make the first cut.
 
-Making another image costs less and less. Your judgment matters more and more. An image used to take hours to make and seconds to assess. Now AI can make hundreds at a time. You still have to decide which ones work, why they work, and which mistakes you never want to see again.
+## Why do I have to correct the same mistake five times?
 
-![Four ways judgment gets lost: you never write it down, the tool forgets it, ratings mean different things, or the next task ignores it.](docs/images/en/better-taste-lost.jpg)
+Say you’re writing a headline. A noodle shop owner told you that after a menu change, the shop sold 30 more bowls over the weekend. AI suggests:
 
-**You saved the photo. What happened to all the judgment that went into choosing it?**
+> One Menu Change Sent Noodle Sales Soaring 300%!
 
-## I couldn’t tell you what my taste is
+You hit thumbs down and leave a note:
 
-Here’s a real problem that came up when we were working on Better Taste. Over the years, one team had collected **3,000 photos and other assets**. How would you teach an AI to pick photos the way you do?
+> **He said 30 more bowls. He never said how many he used to sell. Don’t turn a count into a percentage.**
 
-“Easy. Write a prompt.”
+A week later, you’re interviewing a gym owner. The gym signed up 20 more members this month than last month.
 
-All right, finish this sentence: “The photos I like usually have these things in common…”
+This time, ask AI to check last week’s note first. Now it has a reason to flag the missing number: how many people joined last month? You can write “20 more sign-ups.” You can’t say “up 20%.”
 
-A little harder than it sounds, isn’t it?
+**A headline you never published about a noodle shop just helped you edit a story about a gym.**
 
-![Recognizing a good photo is easier than explaining a preference, finding exceptions, and knowing when a rule still applies.](docs/images/en/better-taste-difficulty.jpg)
+That’s why it’s worth keeping the things you turn down.
 
-An experienced retail scout stands outside a storefront for a minute and knows to pass on the lease. A teacher flips through a stack of assignments, pulls one out, and says, “We should talk to this student.”
+## You already rate things every day
 
-Now ask either of them to write a handbook that would let someone else make the same calls.
+Most of the time you just don’t write down a score.
 
-**Knowing what to pick and explaining how you know are two different skills.**
+- **Reading an article:** “I love how this opens. I want to try that.”
+- **Picking a photo:** “That one. The natural light beats all the retouching in the world.”
+- **Reviewing a proposal:** “Good analysis, but I still don’t know what to do tomorrow.”
+- **Listening to an AI voiceover:** “This one sounds like me. Especially that pause halfway through.”
+- **Checking a news feed:** “Another big headline with no firsthand reporting. Please stop sending me these.”
 
-## Another way to teach AI
+Those offhand remarks say a lot about your taste, experience, and professional judgment.
 
-If you know the magazine’s name goes in the top left corner, tell the AI to leave room there. No need to make it guess.
+**Better Taste helps you capture that judgment while it’s still fresh.**
 
-What about the things you can’t quite explain yet?
+## Four actions are enough
 
-![Two ways to teach AI: state a clear rule up front, or make a choice and refine it together using the next example.](docs/images/en/better-taste-teach.jpg)
+**Like, rate, dislike, comment.** Watch what happens as you pick a photo and save your reasons.
 
-Imagine this conversation:
+![Red Steps gets 82, Blue Ridge gets a thumbs down, and Hall of Light gets 95. A side-by-side choice and a note are saved separately.](docs/images/en/better-taste-walkthrough.gif)
 
-![Two orange cats in the sun. On the left, sunlight covers the cat’s back. On the right, it falls in small patches through the leaves.](docs/images/en/better-taste-which-cat.jpg)
+*This demo uses sample data. The last screen shows the scores, note, and head-to-head choice.*
 
-> **You:** The one on the right. 95.
->
-> **AI:** Should I look for more orange cats for the next issue?
->
-> **You:** It doesn’t have to be a cat. It’s the light coming through the leaves.
->
-> **AI:** How about this one? A bike under a tree, with the same patches of sunlight on the seat.
->
-> **You:** Yes! Just not that harsh midday glare. I want it to feel cool, like sitting in the shade.
+Did you catch that? **Hall of Light scored 95. But when the two were put side by side, Red Steps won with an 82.**
 
-A minute ago, all you knew was that you preferred the picture on the right. One more example helped you describe the exact kind of light you wanted.
+Here’s the note on Red Steps:
 
-**If you can choose, you can start teaching. You don’t have to spend a weekend turning ten years of experience into a manual.**
+> The red wall and diagonal shadow draw my eye straight to the person.
 
-Better Taste guides your agent to save a reference to the original, your choice, and your exact words together. The next time you ask, the agent can bring back the example, suggest what might have mattered, and show you a new set of options.
+Next time you’re picking a photo for a poster featuring a person, do you want AI to sort by score alone, or read that sentence too?
 
-If it guesses wrong, correct it. A single 95 tells the AI that you chose a photo. It doesn’t tell it that you love orange cats. **You get to check the pattern the AI thinks it sees. A guess should never be passed off as something you said.**
+The score says how much you liked each photo. The head-to-head result says which one you picked this time. As for why, **your own words are better evidence than an AI guess.**
 
-## Where does this help?
+## Isn’t this just a Like button?
 
-| What you’re choosing | What you’d like AI to do next time |
+Drawing a heart on a web page is easy. Now imagine building it three times for three different tools. Will your notes still be there next month? And if you gave a photo an 85 but bookmarked an article, did that bookmark mean “I love this” or just “read later”?
+
+Better Taste handles three jobs you’d otherwise have to figure out for every tool:
+
+| Behind the scenes | What that means for you |
 | --- | --- |
-| **Other people’s work** — photos, ads, industry reports | “Find the ones I actually want to learn from. Leave out the things I just bookmarked to read later.” |
-| **Your own work or AI drafts** — covers, headlines, soundtracks | “Take the first pass. Catch the issues I flagged last time before I have to point them out again.” |
-| **Professional decisions** — products, proposals, student work | “Why did we turn down a similar proposal? Pull up the reasons so I can see what’s changed.” |
+| **Automation** | Tell your agent, “Add Better Taste to my media library.” It can build on your existing project without making you specify every button. |
+| **Persistent storage** | Keep each judgment linked to the original. Save it, reopen the app, and read it back. A red heart on the screen isn’t proof it was saved. |
+| **Consistent ratings** | Use the same rating habits across tools. Keep track of who reviewed what, in which context, and what they actually said. |
 
-Where should you start? Ask yourself: **Will I do this again? Do I have a lot to sort through? What does a bad choice cost?** Picking three stories from forty pitches every week is a good candidate. Even if you only review products twice a year, finding the reason you rejected one last time could save a round of research.
+## Start with something you do every week
 
-If it’s a one-off and you’ll never use the decision again, just pick and move on.
+| What you do | A judgment worth saving | How to use it next time |
+| --- | --- | --- |
+| Make short videos | The title grabs attention but overstates the facts. | Flag similar claims before publishing. |
+| Follow industry news | Ten outlets covered the story. Only one linked to the original report. | Prioritize primary sources, not just popularity. |
+| Review proposals as a team | Sales likes how quickly the deal could close. Delivery worries about the cost of fulfilling it. | Keep both views and check whether the next proposal addresses the disagreement. |
+| Train a new colleague | “Lots of foot traffic, but the station exit is across the road. It’s a ten-minute detour to cross.” | At the next potential store location, walk the customer’s route together. |
+
+**You don’t need to write a field guide first. If you can make a choice, you can start teaching.**
+
+## Do I have to rate all 100?
+
+No. You’re here to pick something, not to label a dataset.
+
+![A grid of 100 images. Sixteen get a heart, and the rest are left unrated.](docs/images/en/better-taste-picks.gif)
+
+*This time, 16 out of 100 made the cut. You could pick one, or none at all.*
+
+| Your first reaction | What to do |
+| --- | --- |
+| “Next.” | Skip it. Unrated doesn’t mean disliked. |
+| “Worth keeping.” | Tap ♥ to start at **60**. |
+| “Let’s use this as a reference.” | Drag to **80**. Save **95–99** for exceptional examples. |
+| “Please don’t do that again.” | Give it a thumbs down. That marks it “Avoid” and clears the positive score. It doesn’t assign a zero. |
+
+A tap is usually enough. If something stands out, for better or worse, add a sentence about why. **You can also leave a note without rating anything.**
+
+## What can I do with my ratings tomorrow?
+
+Back to those 100 news stories. You’ve picked three a day for a month. Tomorrow morning, try handing the most time-consuming part to your agent.
+
+**1. Make the first cut.** Use high scores as examples and past rejections to spot recurring mistakes.
+
+```text
+Use my news ratings and notes from the past two weeks to shortlist 10 stories from today’s batch.
+When several outlets cover the same story, try to find the original source. Explain each pick.
+Include one or two promising topics I rarely read. I’ll pick the final three.
+```
+
+**2. Help me see what I look for.** It’s often easier to spot a pattern in past decisions than to explain your criteria from scratch.
+
+```text
+Review my notes on story ideas from the past month. Which reasons keep coming up?
+Where are the exceptions? For each pattern, show the original idea and quote my notes.
+Separate what I said from what you inferred. If you’re unsure, show me two or three examples
+and let me choose again. Don’t change any rules yet.
+```
+
+**3. Bring old favorites into a new project.**
+
+```text
+I’m planning a 60-second short called Summer in the City. Use only the footage and music
+libraries I’ve authorized. Find five highly rated shots and pair them with a song I liked.
+Show the originals and my notes. Explain why they fit. Pitch the idea first; don’t edit the video.
+```
+
+Your agent needs permission and access to the relevant records and materials. **Rating something doesn’t automatically train a model.** Ask which past decisions it used and what changed. Then correct anything it got wrong.
 
 ## How to install
 
@@ -122,127 +172,37 @@ Once installed, you can simply tell your AI agent:
 - **“Find use cases”** — Discover where Better Taste could be most useful in your work.
 - **“Integrate Better Taste into this project”** — Get started right away.
 
+## Can I start without building an app?
 
-## Do I have to rate all 3,000 photos first?
-
-Of course not. **You’re here to pick a photo, not label a dataset.**
-
-Imagine you’re choosing another cover for the same series next month. This time the subject is a bike by the curb.
-
-![An example, not a benchmark: instead of starting over, retrieve the previous cat photo and its note about dappled light to shortlist street scenes.](docs/images/en/better-taste-library.jpg)
-
-If all you saved was a picture of a cat, it might never occur to you to look there. But a note that says “The cat can go. Keep the light through the leaves” helps you choose a picture **without a cat**.
-
-If your agent can view images and has permission to read your ratings and originals, try this:
+**A Feishu (Lark) Base table is enough to get started.** Say your team meets every week to choose story ideas.
 
 ```text
-I picked photos for the summer issue last time. Find the originals I rated 90 or higher
-and the notes I left. Which details would carry over? Shortlist three street shots
-from this batch, with a bicycle as the subject. Show me each original and why it made
-the cut. If a file or a reason is missing, say so. Don’t invent one.
+Use Better Taste to design a Feishu Base table for story ideas, source links, reviewers,
+ratings or thumbs down, notes, and timestamps. Keep each reviewer’s feedback separate,
+even when two people review the same idea. Show me the fields and two sample records first.
+If you can’t access Feishu, show me how to set up the table manually.
 ```
 
-One reference is enough to start. You’ll be looking through photos again anyway. Leave another note the next time something catches your eye.
-
-## How to rate
-
-Suppose AI gives you a hundred images. You skim past most of them. Do you really care whether number 43 deserves a 32 or a 37?
-
-But one of them belongs on your next cover. Another makes you want to say, “Please never do that again.” Those two are worth a few extra seconds.
-
-![Skip unremarkable items, dislike dealbreakers, or tap the heart and rate from 60 to 99. A reason helps most at either extreme.](docs/images/en/better-taste-scale.jpg)
-
-The scale is deliberately uneven. **Most of the time, keep moving. When something is unusually good or really bothers you, say a little more.**
-
-| Your first reaction | What to do |
-| --- | --- |
-| “Fine. Next.” | Skip it. Unrated doesn’t mean disliked. |
-| “Worth keeping.” | Tap ♥ for **60**. That’s often enough. |
-| “This one stands out.” | Drag right. **70** is worth studying. **80 or more** is a strong reference. |
-| “This is the standard.” | Save **95** for a rare benchmark and **99** for your personal best. |
-| “This is a dealbreaker.” | Tap thumbs down. It clears any positive score. It doesn’t record a zero. |
-
-A note like “The skin has been smoothed until there’s no texture left” is more useful than “Looks bad.” **Notes are always optional.** You can also leave a note without rating. Tap the heart or thumbs down again to undo it. Your notes and tags stay.
-
-The same gestures work for a song. In this English recording of the demo, we tap the heart, drag to 85, explain why we like the title, then reopen the saved note.
-
-![Rating Cat on a Tin Roof, dragging from 60 to 85, adding a reason and the Story tag, then reopening the saved note.](docs/images/en/better-taste-demo.gif)
-
-## Three tools, three ways to say “I like this”?
-
-You heart a photo, give a song four stars, and bookmark a story. Months later, you ask AI to pull up your favorites. Is four stars a favorite? Did you bookmark that story because it was a great example, or because you hadn’t read it yet?
-
-We built Better Taste as a reusable skill so you can keep the same habits across a photo workspace, a music library, and a news reader. Behind the scenes, each tool can record the same essentials: **who judged what, in which context, and why.**
-
-That gives decisions you made in three different places a chance to work together.
-
-![An example of drawing on three libraries with permission: the light in a photo, an acoustic guitar track, and a shot of sunlight moving on a bicycle seat.](docs/images/en/better-taste-language.jpg)
-
-Imagine a short film called *Summer in the City*. You hear cicadas. For a few seconds, spots of sunlight dance on a bike seat. Then the guitar comes in. The cat never made the cut. The light did.
+**Already have a workspace?** Ask your agent to add feedback where you work.
 
 ```text
-I’m making a 60-second short called Summer in the City. Only use the inspiration,
-music, and video libraries I’ve authorized. Choose an opening from references I rated
-80 or higher. Pick three highly rated songs from the last three months and pair each
-with a shot I filmed. Link the originals, quote my notes, and explain each pairing.
-Tell me if a library is inaccessible. Don’t invent feedback. Propose a plan only;
-don’t edit the film yet.
+Add Better Taste to my media library. Keep existing bookmarks, tags, and history intact.
+Rate a test item, add a note, restart the app, and read both back. Tell me where they’re stored.
+Don’t change recommendations yet. Once I confirm, try using that note in the next shortlist.
 ```
 
-## Use it in your project
+## Will you start with all 100 again tomorrow?
 
-**Not sure where to start?** Tell your agent what you usually select, revise, or reject.
+The first time, you picked three out of 100.
 
-```text
-Use Better Taste to help me decide where feedback would be useful. Each week I pick
-three story ideas and review twenty assignments. Which decisions would be worth
-saving? How could I use them next time? Use only what I’ve told you. Don’t read
-files or change anything yet.
-```
+Next time, you can ask, “If it were up to you, which ten would you put in front of me, and why?”
 
-You can also point it to the current project, a folder, or work history you’ve authorized it to read.
+Maybe the one story you cared about most still didn’t make the list. But now you can point to it and say, **“This one. Everyone else repeated the story. This reporter actually went there and talked to people.”**
 
-**Already have a library?** Start by adding feedback. Leave recommendations alone for now.
+![When anyone can generate 100 answers in a second, what’s rare is knowing which one to pick—and how to teach AI to do it, too.](docs/images/en/better-taste-choice.png)
 
-```text
-Add Better Taste to my photo library. Check how accounts, favorites, tags, and storage
-work today. Reuse what fits. Preserve my originals and existing records. If old ratings
-are ambiguous, ask me before mapping them. Don’t change recommendations yet.
-Rate a test image and add a note in the UI. Restart, read them back, then test a failed
-save and a retry. Tell me where the data lives, how to read it, and what wasn’t tested.
-Which records could help me choose my next cover? Wait for my approval to connect them.
-```
+**[Install Better Taste](#how-to-install)** and start with your next “yes, this one” or “definitely not.”
 
-**Starting from scratch?** You can build feedback into the first version.
-
-```text
-Build a tool that lets me choose between two course covers. Keep both originals,
-my pick, and an optional reason. Before generating new covers, let me decide whether
-to reference past choices for similar courses. Use Better Taste to save the records
-and verify that you can read them back. Don’t turn my choices into team policy.
-```
-
-## Why do we care so much about saving it?
-
-![I finally found one I love. Please save it.](docs/images/en/better-taste-quote.jpg)
-
-You’ve probably said this while looking through photos: “Wait. Go back one.”
-
-You might look at hundreds of images in an afternoon and say that just twice.
-
-In the moment, you know exactly why you wanted another look. Six months later, when you find that orange cat in your favorites, will you remember?
-
-Then you see the note you left: “That’s exactly what it felt like to sit under a tree on a hot day when I was a kid.” And it all comes back.
-
-**What we want to save is the reason you said “Wait.”**
-
-If each batch helps a little with the next one, eventually you might feel comfortable saying, “Take the first pass for me. Come get me when you’re unsure.”
-
-We’d like you to be able to switch tools and models years from now and take those hard-won lessons with you.
-
-Next time a photo stops you, leave your future self a line: **“If I took the cat out of this picture, what would I want to keep?”**
-
-
-**Start with the next image that makes you say, “Wait. Go back one.”**
+If it saves you from explaining the same thing even once, [give Better Taste a star on GitHub](https://github.com/YTruman/better-taste).
 
 [MIT License](LICENSE) · [Changelog](CHANGELOG.md) · [Contributing](CONTRIBUTING.md)
