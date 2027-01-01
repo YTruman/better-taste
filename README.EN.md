@@ -2,7 +2,7 @@
 
 **English** | [中文](README.md) · [Watch the demo](#four-actions-are-enough) · [Install](#how-to-install)
 
-![Better Taste — Turn your taste and judgment into data AI can use.](docs/images/en/better-taste-launch.jpg)
+![Better Taste — Turn your taste and judgment into data AI can use.](docs/media/en/better-taste-launch.jpg)
 
 <p align="center">
   <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/version-v1.0.0-2454C4" alt="version · v1.0.0"></a>
@@ -23,7 +23,7 @@ And there, near the top of the list, is **exactly the kind of story you told it 
 
 ## The most expensive part of using AI might not be the tokens
 
-![What we waste most today isn’t AI tokens. It’s human judgment. — Truman, CEO of YITANG](docs/images/en/better-taste-quote-strip.png)
+![What we waste most today isn’t AI tokens. It’s human judgment. — Truman, CEO of YITANG](docs/media/en/better-taste-quote-strip.png)
 
 AI can write 20 more headlines in seconds. Knowing which one to publish might have taken you a decade in the business.
 
@@ -69,7 +69,7 @@ Those offhand remarks say a lot about your taste, experience, and professional j
 
 **Like, rate, dislike, comment.** Watch what happens as you pick a photo and save your reasons.
 
-![Red Steps gets 82, Blue Ridge gets a thumbs down, and Hall of Light gets 95. A side-by-side choice and a note are saved separately.](docs/images/en/better-taste-walkthrough.gif)
+![Red Steps gets 82, Blue Ridge gets a thumbs down, and Hall of Light gets 95. A side-by-side choice and a note are saved separately.](docs/media/en/better-taste-walkthrough.gif)
 
 *This demo uses sample data. The last screen shows the scores, note, and head-to-head choice.*
 
@@ -110,7 +110,7 @@ Better Taste handles three jobs you’d otherwise have to figure out for every t
 
 No. You’re here to pick something, not to label a dataset.
 
-![A grid of 100 images. Sixteen get a heart, and the rest are left unrated.](docs/images/en/better-taste-picks.gif)
+![A grid of 100 images. Sixteen get a heart, and the rest are left unrated.](docs/media/en/better-taste-picks.gif)
 
 *This time, 16 out of 100 made the cut. You could pick one, or none at all.*
 
@@ -199,7 +199,7 @@ Next time, you can ask, “If it were up to you, which ten would you put in fron
 
 Maybe the one story you cared about most still didn’t make the list. But now you can point to it and say, **“This one. Everyone else repeated the story. This reporter actually went there and talked to people.”**
 
-![When anyone can generate 100 answers in a second, what’s rare is knowing which one to pick—and how to teach AI to do it, too.](docs/images/en/better-taste-choice.png)
+![When anyone can generate 100 answers in a second, what’s rare is knowing which one to pick—and how to teach AI to do it, too.](docs/media/en/better-taste-choice.png)
 
 **[Install Better Taste](#how-to-install)** and start with your next “yes, this one” or “definitely not.”
 

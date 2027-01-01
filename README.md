@@ -2,7 +2,7 @@
 
 [English](https://github.com/YTruman/better-taste/blob/main/README.EN.md) | **中文**　·　[看操作演示](#四个动作就够了)　·　[直接安装](#怎么安装)
 
-![Better Taste｜把判断力和审美，变成 AI 能用的偏好数据资产](docs/images/better-taste-launch.jpg)
+![Better Taste｜把判断力和审美，变成 AI 能用的偏好数据资产](docs/media/better-taste-launch.jpg)
 
 <p align="center">
   <a href="https://github.com/YTruman/better-taste/blob/main/CHANGELOG.md"><img src="https://img.shields.io/badge/%E7%89%88%E6%9C%AC-v1.0.0-2454C4" alt="版本 · v1.0.0"></a>
@@ -23,7 +23,7 @@
 
 ## 你花在 AI 身上最贵的，可能不是 Token
 
-![现在最大的浪费，不是 AI Tokens 的浪费，而是人类判断力的浪费。 —— Truman，一堂 CEO](docs/images/better-taste-quote-strip.png)
+![现在最大的浪费，不是 AI Tokens 的浪费，而是人类判断力的浪费。 —— Truman，一堂 CEO](docs/media/better-taste-quote-strip.png)
 
 让 AI 再写 20 个标题，几秒钟就够了。知道哪一个值得发，你可能在这个行业里练了十年。
 
@@ -71,7 +71,7 @@ AI 给你写了一个标题：
 
 **点赞、评分、点踩、评论。** 先看一次从挑图到留下记录的全过程。
 
-![示例演示：红墙长阶从 60 分拖到 82 分，蓝调山脊被点踩，光的回廊评为 95 分；二选一后给红墙长阶写下理由，并查看记录。](docs/images/better-taste-walkthrough.gif)
+![示例演示：红墙长阶从 60 分拖到 82 分，蓝调山脊被点踩，光的回廊评为 95 分；二选一后给红墙长阶写下理由，并查看记录。](docs/media/better-taste-walkthrough.gif)
 
 *操作演示使用样例数据。最后可以看到，评分、批注和二选一的结果都留下了记录。*
 
@@ -112,7 +112,7 @@ Better Taste 把三件麻烦事放进了一份可以重复使用的 Skill：
 
 不用。你是来挑东西的，又不是来给 AI 做数据标注的。
 
-![翻牌演示：100 张素材中，16 张被点心，其余直接略过。](docs/images/better-taste-picks.gif)
+![翻牌演示：100 张素材中，16 张被点心，其余直接略过。](docs/media/better-taste-picks.gif)
 
 *100 张素材，这一轮只选了 16 张。你可以只选一张，也可以一张都不选。*
 
@@ -196,7 +196,7 @@ Better Taste 把三件麻烦事放进了一份可以重复使用的 Skill：
 
 也许它还是漏掉了你最看重的那一条。但这次，你可以把那篇文章指给它看：**「就是这篇。你看，别家都在转述，只有他去现场问了人。」**
 
-![当所有人都能一秒钟生成一百个版本答案的时候，真正稀缺的，是知道「要哪一个」，并且让 AI 也可以快速学会的人。](docs/images/better-taste-choice.png)
+![当所有人都能一秒钟生成一百个版本答案的时候，真正稀缺的，是知道「要哪一个」，并且让 AI 也可以快速学会的人。](docs/media/better-taste-choice.png)
 
 **[安装 Better Taste](#怎么安装)**，从今天这一次「这个行」「这个不行」开始。
 
